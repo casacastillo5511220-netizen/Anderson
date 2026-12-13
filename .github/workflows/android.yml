@@ -23,6 +23,8 @@ jobs:
           base64 -d logo.b64 > app/src/main/res/drawable/brand_logo.jpg
           file app/src/main/res/drawable/brand_logo.jpg
       - uses: android-actions/setup-android@v3
+        with:
+          packages: 'platform-tools'
       - name: Install Android SDK
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - name: Compile APK
